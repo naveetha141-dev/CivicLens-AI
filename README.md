@@ -41,8 +41,7 @@ https://civiclens-ai-njpd5pmnyuwsycebavp9tp.streamlit.app/
 
 ### 1. Report Submission
 
-    ![Report Submission](Report_Submission.png)
-
 ### 2. Duplicate Detection
+
 ### 3. Moderator Dashboard
-     ![Moderator Dashboard](Moderator_Dashboard.png)
+     
