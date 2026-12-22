@@ -32,3 +32,13 @@ A small, runnable prototype for community issue reporting and moderator review.
 The current MVP uses keyword rules and text similarity, not trained image-recognition or speech-recognition models. The uploaded photo is stored and shown to the moderator; it is not automatically classified. Voice, multilingual support, trained vision models, semantic matching, login and production hosting are planned integrations.
 
 This is a demonstration prototype, not an official municipal complaint service.
+
+## Live Demo
+
+https://civiclens-ai-njpd5pmnyuwsycebavp9tp.streamlit.app/
+
+## Screenshots
+
+### 1. Report Submission
+### 2. Duplicate Detection
+### 3. Moderator Dashboard
